@@ -241,4 +241,3 @@ or API keys are required.
 
 Ishita Singh
 
-Cybersecurity portfolio and Python learning project.
