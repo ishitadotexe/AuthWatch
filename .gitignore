@@ -18,3 +18,5 @@ venv/
 # Local and private logs
 *.log
 private_logs/
+# Personal interview preparation
+INTERVIEW.md
